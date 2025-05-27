@@ -1,0 +1,26 @@
+[project]
+name = "autosar-dext"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nguyen Khac Duy (MS/ETA-Hub-JP)", email = "Duy.NguyenKhac2@vn.bosch.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "attrs>=25.3.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.15.0",
+    "pylint>=3.3.7",
+    "ruff>=0.11.11",
+]
+
+[tool.uv]
+package = true
